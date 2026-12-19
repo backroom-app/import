@@ -288,7 +288,7 @@ return {
     name: 'Import',
     version: '1.1.0',
     author: 'Backroom',
-    description: 'Says where to sign in to Spotify, and reads your playlists and liked songs from Spotify, YouTube Music and export files for Import Library.',
+    description: 'Sources from Spotify, YouTube Music and export files from other services: reads your playlists and liked songs into Import Library.',
     type: 'IMPORT',
     hosts: ['api.spotify.com', 'accounts.spotify.com', 'music.youtube.com'],
     signIn: signIn,
